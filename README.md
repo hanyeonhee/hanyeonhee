@@ -39,7 +39,7 @@
 - **[Merging](https://apps.apple.com/kr/app/merging/id6444030377)**: 개발자 커뮤니티 앱, App Store ‘오늘의 앱’ 선정 (2022)
 - **HIG Quiz App**: Apple Developer Academy @ POSTECH에서 만든 HIG 학습 퀴즈 앱 (2022)
 - **[당근채찍](https://www.behance.net/gallery/159725647/-UIUX-)**: 핀테크 서비스, 마이 핀테크 서비스 해커톤 과학기술정보통신부 장관상 (2022)
-- **[Gemini API 서비스](https://youtu.be/lcMANrDdTSw)**: Google Gemini API Developer Competition 출품, PM (2024)
+- **[Muse Diary](https://ai.google.dev/competition/projects/muse-diary)**: Gemini와 대화하거나 글로 일기를 쓰면 감정에 맞는 음악을 추천하는 앱. Google Gemini API Developer Competition 출품, PM (2024) · [시연 영상](https://youtu.be/lcMANrDdTSw) · **GitHub 소스코드 공개** ([Flutter 앱](https://github.com/geminiApiDevKorea/diary_flutter) · [서버 API](https://github.com/geminiApiDevKorea/gem-api))
 
 ### 커뮤니티
 
